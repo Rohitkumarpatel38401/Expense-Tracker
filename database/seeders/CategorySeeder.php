@@ -14,7 +14,9 @@ class CategorySeeder extends Seeder
             'Travel',
             'Shopping',
             'Health',
-            'Rent'
+            'Rent',
+            'Bills',
+            'Entertainment'
         ];
 
         foreach ($categories as $category) {
